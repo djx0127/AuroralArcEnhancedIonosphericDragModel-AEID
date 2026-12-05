@@ -135,11 +135,7 @@ ParamsEvaluationAnalysisMain             % sensitivity of the calibrated paramet
 Source: CelesTrak (https://celestrak.org/). The `Dataset/TLEData/` folder contains the TLE files of the eight formations, three satellites each.
 
 ### 2. TLE-IRI Dataset
-MATLAB `.mat` format, `Dataset/RegressionDataRevise2/YG*_TLE-IRIData.mat`. Each file contains the structures `Data_A`, `Data_B` and `Data_C`, which include:
-- orbit states in TLE intervals and sub-intervals;
-- ionospheric parameters in the sub-intervals from the IRI-2020 model;
-- neutral density from NRLMSISE-00;
-- MLAT/MLT of every sub-interval point.
+The YG*_IRIData.mat and YG*_TLE-IRIData.mat files are not included: one file is 30-60 MB and the eight formations exceed 350 MB, beyond GitHub's per-file limit. Run the three DataProcess steps on the TLE files in Dataset/TLEData/ to regenerate them into Dataset/RegressionDataRevise2/.
 
 ## Citation
 
